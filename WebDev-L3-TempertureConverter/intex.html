@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page">
+
+        <!-- Heading -->
+        <header class="header">
+            <h1>Temperature <span>Converter</span></h1>
+            <p>
+                Instant <span class="blue">Celsius</span>,
+                <span class="orange">Fahrenheit</span> &
+                <span class="purple">Kelvin</span> Conversion
+            </p>
+            <div class="line"></div>
+        </header>
+
+        <!-- Converter Card -->
+        <section class="converter-card">
+
+            <!-- From Section -->
+            <div class="conversion-side">
+                <label for="fromUnit">FROM</label>
+
+                <select id="fromUnit">
+                    <option value="Celsius">Celsius (°C)</option>
+                    <option value="Fahrenheit">Fahrenheit (°F)</option>
+                    <option value="Kelvin">Kelvin (K)</option>
+                </select>
+
+                <div class="temperature-input">
+                    <input type="number" id="temperature"
+                           value="100" step="any">
+                    <span id="fromSymbol">°C</span>
+                </div>
+            </div>
+
+            <!-- Arrow Button -->
+            <div class="arrow-section">
+                <button id="convertBtn" aria-label="Convert temperature">
+                    ➜
+                </button>
+            </div>
+
+            <!-- To Section -->
+            <div class="conversion-side">
+                <label for="toUnit">TO</label>
+
+                <select id="toUnit">
+                    <option value="Fahrenheit">Fahrenheit (°F)</option>
+                    <option value="Celsius">Celsius (°C)</option>
+                    <option value="Kelvin">Kelvin (K)</option>
+                </select>
+
+                <div class="temperature-output">
+                    <strong id="mainResult">212</strong>
+                    <span id="toSymbol">°F</span>
+                </div>
+            </div>
+
+            <!-- Error Message -->
+            <p id="error" role="alert"></p>
+
+            <!-- All Temperature Results -->
+            <div class="result-cards">
+
+                <div class="result-box purple-box">
+                    <div class="result-icon">♨</div>
+                    <div>
+                        <p>Kelvin (K)</p>
+                        <h2 id="kelvinResult">373.15 K</h2>
+                    </div>
+                </div>
+
+                <div class="result-box cyan-box">
+                    <div class="result-icon">♨</div>
+                    <div>
+                        <p>Fahrenheit (°F)</p>
+                        <h2 id="fahrenheitResult">212 °F</h2>
+                    </div>
+                </div>
+
+                <div class="result-box orange-box">
+                    <div class="result-icon">❄</div>
+                    <div>
+                        <p>Celsius (°C)</p>
+                        <h2 id="celsiusResult">100 °C</h2>
+                        <small>Temperature Scale</small>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features">
+
+            <div class="feature">
+                <div class="feature-icon blue-icon">ϟ</div>
+                <p>Instant<br>Conversion</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon cyan-icon">✓</div>
+                <p>Accurate<br>Results</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon purple-icon">⟳</div>
+                <p>Multi-Scale<br>Support</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon orange-icon">♙</div>
+                <p>Private &<br>Secure</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Temperature Converter | Designed with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
